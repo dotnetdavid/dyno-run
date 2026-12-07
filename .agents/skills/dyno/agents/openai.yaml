@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dyno-Run"
+  short_description: "Baseline and retest local app performance"
+  default_prompt: "Use $dyno to evaluate this local app or compare a modified build with its baseline."

@@ -1,0 +1,7 @@
+# Local measurement artifacts
+/runs/
+/evidence/
+
+# Local environment files
+.env
+.env.*
